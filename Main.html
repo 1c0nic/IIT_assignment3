@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://kit.fontawesome.com/8f6b395608.js" crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="styles/styles.css">
+    <title>Australian Landscapes</title>
+    <style>
+        .content header{
+            text-align: center;
+            margin-bottom: 20px;
+        }
+
+        hr{
+            margin: 20px auto;
+            width: 50%;
+            border: 3px solid #333;
+            margin-top: 10px;
+        }
+
+        .content img{
+            width: 100%;
+            height: auto;
+            margin-bottom: 20px;
+            border-radius: 10px;
+        }
+
+        .content p{
+            text-align: center;
+            font-size: 18px;
+            line-height: 1.6;
+            margin-bottom: 20px;
+        }
+        
+        .card {
+            margin: 20px;
+            position: relative;
+            width: 50%;
+        }
+
+        .landscape-image {
+            width: 100%;
+            height: auto;
+            display: block;
+        }
+
+        .overlay {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            border-radius: 10px;
+            background: rgba(0, 0, 0, 0.3);
+            opacity: 0;
+            transition: opacity 0.3s ease;
+        }
+
+        .card:hover .overlay {
+            opacity: 1;
+        }
+
+        .text {
+            color: white;
+            font-size: 20px;
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            -webkit-transform: translate(-50%, -50%);
+            -ms-transform: translate(-50%, -50%);
+            transform: translate(-50%, -50%);
+            text-align: center;
+        }
+
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <nav>
+            <ul>
+                <li>
+                    <a href="#">
+                        <span class="icon"><i class="fa-solid fa-bars"></i></span>
+                        <span class="title">MENU</span>
+                    </a>     
+                </li>
+
+                <li>
+                    <a href="Main.html" aria-current="page">
+                        <span class="icon"><i class="fa-solid fa-house"></i></span>
+                        <span class="title">Home</span>
+                    </a>     
+                </li>
+
+                <li>
+                    <a href="BondiBeach.html" aria-current="page">
+                        <span class="icon"><i class="fa-solid fa-landmark"></i></span>
+                        <span class="title">Landscape 1</span>
+                    </a>     
+                </li>
+
+                <li>
+                    <a href="GreatBarrierReef.html">
+                        <span class="icon"><i class="fa-solid fa-landmark"></i></span>
+                        <span class="title">Landscape 2</span>
+                    </a>     
+                </li>
+
+                <li>
+                    <a href="OperaHouse.html">
+                        <span class="icon"><i class="fa-solid fa-landmark"></i></span>
+                        <span class="title">Landscape 3</span>
+                    </a>     
+                </li>
+
+                <li>
+                    <a href="Uluru.html">
+                        <span class="icon"><i class="fa-solid fa-landmark"></i></span>
+                        <span class="title">Landscape 4</span>
+                    </a>     
+                </li>
+
+                <li>
+                    <a href="DaintreeRainforest.html">
+                        <span class="icon"><i class="fa-solid fa-landmark"></i></span>
+                        <span class="title">Landscape 5</span>
+                    </a>     
+                </li>
+
+                <li>
+                    <a href="Contact.html">
+                        <span class="icon"><i class="fa-solid fa-address-book"></i></span>
+                        <span class="title">Contact</span>
+                    </a>     
+                </li>
+
+                <li>
+                    <a href="Meta.html">
+                        <span class="icon"><i class="fa-solid fa-file-prescription"></i></span>
+                        <span class="title">Meta</span>
+                    </a>     
+                </li>
+
+                <li>
+                    <a href="References.html">
+                        <span class="icon"><i class="fa-solid fa-book"></i></span>
+                        <span class="title">References</span>
+                    </a>     
+                </li>
+            </ul>
+        </nav>
+
+        <div class="content">
+            <header>
+                <h1>Australian Landscapes</h1>
+                <hr>
+            </header>
+            <p>This is a simple webpage showcasing some of the most beautiful landscapes in Australia. Use the menu to navigate through different sections.</p>
+
+            <div class="image-container">
+                <div class="card">
+                        <img src="images/bondi_beach.jpg" alt="Landscape 1" class ="landscape-image">
+                        <a href="BondiBeach.html">
+                            <div class="overlay">
+                                <div class="text">
+                                    Bondi Beach
+                                </div>
+                            </div>
+                        </a>
+                </div>
+                <blockquote cite="https://www.cntraveler.com/activities/sydney/bondi-beach">
+                            Sydney’s iconic Bondi Beach sports a sweeping, kilometer-long curve of golden sand, between two headlands, lashed by surf waves. What makes this Eastern Beaches wonder even more unusual is it’s an urban affair, combining swimming and surfing with big-city buzz. Locals love it, tourists flock here, and Bondi's massive on Instagram.
+                </blockquote>
+                    
+                <div class="card">
+                    <img src="images/daintree_rainforest.jpg" alt="Landscape 2" class ="landscape-image">
+                    <a href="DaintreeRainforest.html">
+                        <div class="overlay">
+                            <div class="text">
+                                Daintree Rainforest
+                            </div>
+                        </div>
+                    </a>
+                </div>
+                <blockquote cite="https://www.rainforestrescue.org.au/explore-the-rainforest/daintree/daintree-rainforest/">
+                           The Daintree is part of the broader World Heritage Listed Wet Tropics region of Queensland, Australia – situated within the Daintree National Park. The Wet Tropics were world heritage listed in 1988 (source), being recognised as one of the most universally valuable natural areas on Earth. Its significance is not limited to just Australians or the local community but the natural, scientific, and cultural benefits it provides for the entire world.
+                </blockquote>
+
+                <div class="card">
+                    <img src="images/great_barrier_reef.jpg" alt="Landscape 3" class ="landscape-image">
+                    <a href="GreatBarrierReef.html">
+                        <div class="overlay">
+                            <div class="text">
+                                Great Barrier Reef
+                            </div>
+                        </div>
+                    </a>
+                </div>
+                <blockquote cite="https://www.australia.com/en/places/great-barrier-reef.html">
+                            The Great Barrier Reef is the world's largest coral reef system, composed of over 2,900 individual reefs and 900 islands stretching over 2,300 kilometers. It is located in the Coral Sea, off the coast of Queensland, Australia. The reef is renowned for its stunning marine biodiversity, including a wide variety of corals, fish, mollusks, sea turtles, and other marine life. It is a UNESCO World Heritage Site and one of the most popular tourist destinations in Australia, attracting millions of visitors each year who come to snorkel, dive, and explore its vibrant underwater ecosystem.
+                </blockquote>
+
+                <div class="card">
+                    <img src="images/opera_house.jpg" alt="Landscape 4" class ="landscape-image">
+                    <a href="OperaHouse.html">
+                        <div class="overlay">
+                            <div class="text">
+                                Sydney Opera House
+                            </div>
+                        </div>
+                    </a>
+                </div>
+                <blockquote cite="https://www.sydneyoperahouse.com/">
+                    The Sydney Opera House is a multi-venue performing arts centre in Sydney, New South Wales, Australia. It is one of the 20th century's most famous and distinctive buildings. Designed by Danish architect Jørn Utzon, the building was formally opened on 20 October 1973. The Opera House is situated on Bennelong Point in Sydney Harbour, and is one of the most photographed buildings in the world.
+                </blockquote>
+
+                <div class="card">
+                    <img src="images/uluru.jpg" alt="Landscape 5" class ="landscape-image">
+                    <a href="Uluru.html">
+                        <div class="overlay">
+                            <div class="text">Uluru</div>
+                        </div>
+                    </a>
+                </div>
+                <blockquote cite="https://www.australia.com/en/places/uluru.html">
+                    Uluru, also known as Ayers Rock, is a massive sandstone monolith located in the heart of the Northern Territory's arid "Red Centre". It is one of Australia's most iconic landmarks and holds great cultural significance for the Indigenous Anangu people, who have lived in the area for thousands of years. Uluru is renowned for its stunning color changes at sunrise and sunset, when it appears to glow a deep red hue. The site is protected within Uluru-Kata Tjuta National Park, a UNESCO World Heritage Site.
+                </blockquote>
+            </div>
+            
+            <footer style="font-size: 12px; font-weight: 700;">
+                <p>&copy; 2025 Doan Hai Tuan Nguyen - Student ID: u3304745</p>
+            </footer>
+        </div>
+    </div>
+</body>
+</html>
